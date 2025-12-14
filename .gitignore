@@ -1,0 +1,96 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+my_env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment variables
+.env
+*.env
+!env_example.txt
+
+# Logs
+logs/
+*.log
+server.log
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# Experiment results (large files)
+experiments/results/
+*.csv
+*.xlsx
+
+# Model files (large)
+model/
+models/*.gguf
+*.bin
+*.ckpt
+*.pth
+*.safetensors
+
+# Vector stores (large)
+vectorestore/
+vector_stores/
+*.sqlite3
+*.bin
+*.pkl
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Data files (PDFs are large)
+*.pdf
+!**/README.pdf
+
+# Gradio
+gradio_cached_examples/
+flagged/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# HuggingFace cache
+.cache/
+transformers_cache/
+

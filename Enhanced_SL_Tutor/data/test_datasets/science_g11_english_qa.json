@@ -1,0 +1,176 @@
+{
+  "dataset_name": "Grade 11 Science - English",
+  "language": "english",
+  "subject": "science",
+  "grade_level": 11,
+  "created_date": "2024-10-18T00:00:00Z",
+  "description": "Evaluation dataset for Grade 11 Science textbook (English version)",
+  "questions": [
+    {
+      "id": "bio_001",
+      "question": "What is photosynthesis?",
+      "question_type": "definition",
+      "expected_answer": "Photosynthesis is the process by which green plants use sunlight, water, and carbon dioxide to produce glucose and oxygen.",
+      "relevant_pages": [1, 2],
+      "relevant_sections": ["Plant Biology", "Energy Production"],
+      "difficulty": "easy",
+      "topics": ["biology", "plants", "energy"],
+      "metadata": {}
+    },
+    {
+      "id": "bio_002",
+      "question": "Explain the process of cellular respiration",
+      "question_type": "explanation",
+      "expected_answer": "Cellular respiration is a metabolic process where cells convert glucose and oxygen into energy (ATP), carbon dioxide, and water through glycolysis, Krebs cycle, and electron transport chain.",
+      "relevant_pages": [3, 4, 5],
+      "relevant_sections": ["Cell Biology", "Energy Metabolism"],
+      "difficulty": "medium",
+      "topics": ["biology", "cells", "metabolism"],
+      "metadata": {}
+    },
+    {
+      "id": "chem_001",
+      "question": "What are the different types of chemical bonds?",
+      "question_type": "comparison",
+      "expected_answer": "The main types of chemical bonds are ionic bonds (transfer of electrons), covalent bonds (sharing of electrons), and metallic bonds (delocalized electrons in metals).",
+      "relevant_pages": [10, 11],
+      "relevant_sections": ["Chemical Bonding"],
+      "difficulty": "medium",
+      "topics": ["chemistry", "bonding", "atoms"],
+      "metadata": {}
+    },
+    {
+      "id": "bio_003",
+      "question": "How does the heart function?",
+      "question_type": "process",
+      "expected_answer": "The heart pumps blood through four chambers (two atria and two ventricles) in a coordinated cycle, receiving deoxygenated blood from the body, pumping it to the lungs for oxygenation, and then distributing oxygenated blood throughout the body.",
+      "relevant_pages": [15, 16, 17],
+      "relevant_sections": ["Circulatory System", "Human Anatomy"],
+      "difficulty": "medium",
+      "topics": ["biology", "anatomy", "circulation"],
+      "metadata": {}
+    },
+    {
+      "id": "phys_001",
+      "question": "Define Newton's laws of motion",
+      "question_type": "definition",
+      "expected_answer": "Newton's three laws are: 1) An object at rest stays at rest unless acted upon by force; 2) Force equals mass times acceleration (F=ma); 3) For every action, there is an equal and opposite reaction.",
+      "relevant_pages": [25, 26],
+      "relevant_sections": ["Mechanics", "Forces and Motion"],
+      "difficulty": "medium",
+      "topics": ["physics", "motion", "forces"],
+      "metadata": {}
+    },
+    {
+      "id": "chem_002",
+      "question": "What is the pH scale and what does it measure?",
+      "question_type": "definition",
+      "expected_answer": "The pH scale measures the acidity or alkalinity of a solution, ranging from 0 (most acidic) to 14 (most alkaline), with 7 being neutral. It represents the concentration of hydrogen ions in the solution.",
+      "relevant_pages": [30, 31],
+      "relevant_sections": ["Acids and Bases", "Chemical Properties"],
+      "difficulty": "easy",
+      "topics": ["chemistry", "acids", "bases"],
+      "metadata": {}
+    },
+    {
+      "id": "bio_004",
+      "question": "Describe the structure and function of DNA",
+      "question_type": "explanation",
+      "expected_answer": "DNA (deoxyribonucleic acid) is a double helix molecule composed of nucleotides, each containing a sugar, phosphate, and one of four bases (A, T, G, C). It stores genetic information and provides instructions for protein synthesis.",
+      "relevant_pages": [40, 41, 42],
+      "relevant_sections": ["Genetics", "Molecular Biology"],
+      "difficulty": "hard",
+      "topics": ["biology", "genetics", "DNA"],
+      "metadata": {}
+    },
+    {
+      "id": "phys_002",
+      "question": "What is the difference between speed and velocity?",
+      "question_type": "comparison",
+      "expected_answer": "Speed is a scalar quantity representing how fast an object moves, while velocity is a vector quantity that includes both speed and direction of motion.",
+      "relevant_pages": [27, 28],
+      "relevant_sections": ["Kinematics", "Motion"],
+      "difficulty": "easy",
+      "topics": ["physics", "motion", "kinematics"],
+      "metadata": {}
+    },
+    {
+      "id": "chem_003",
+      "question": "Explain the periodic table organization",
+      "question_type": "explanation",
+      "expected_answer": "The periodic table organizes elements by increasing atomic number, with elements in the same column (group) sharing similar chemical properties, and rows (periods) representing electron shell configurations.",
+      "relevant_pages": [35, 36],
+      "relevant_sections": ["Periodic Table", "Elements"],
+      "difficulty": "medium",
+      "topics": ["chemistry", "elements", "periodic table"],
+      "metadata": {}
+    },
+    {
+      "id": "bio_005",
+      "question": "What is mitosis and why is it important?",
+      "question_type": "explanation",
+      "expected_answer": "Mitosis is cell division producing two identical daughter cells, important for growth, tissue repair, and asexual reproduction. It consists of prophase, metaphase, anaphase, and telophase.",
+      "relevant_pages": [45, 46],
+      "relevant_sections": ["Cell Division", "Growth and Development"],
+      "difficulty": "medium",
+      "topics": ["biology", "cells", "division"],
+      "metadata": {}
+    },
+    {
+      "id": "phys_003",
+      "question": "How does gravity affect objects on Earth?",
+      "question_type": "explanation",
+      "expected_answer": "Gravity is the force that attracts objects toward Earth's center, giving them weight and causing them to accelerate downward at approximately 9.8 m/s². It affects all objects regardless of their mass.",
+      "relevant_pages": [29, 30],
+      "relevant_sections": ["Gravity", "Forces"],
+      "difficulty": "easy",
+      "topics": ["physics", "gravity", "forces"],
+      "metadata": {}
+    },
+    {
+      "id": "chem_004",
+      "question": "What happens during a chemical reaction?",
+      "question_type": "process",
+      "expected_answer": "During a chemical reaction, chemical bonds in reactants break and new bonds form to create products. The reaction may absorb or release energy, but the total mass remains constant (law of conservation of mass).",
+      "relevant_pages": [50, 51],
+      "relevant_sections": ["Chemical Reactions", "Conservation Laws"],
+      "difficulty": "medium",
+      "topics": ["chemistry", "reactions", "bonds"],
+      "metadata": {}
+    },
+    {
+      "id": "bio_006",
+      "question": "What is the difference between prokaryotic and eukaryotic cells?",
+      "question_type": "comparison",
+      "expected_answer": "Prokaryotic cells lack a nucleus and membrane-bound organelles (e.g., bacteria), while eukaryotic cells have a nucleus containing DNA and various organelles like mitochondria and endoplasmic reticulum (e.g., animal and plant cells).",
+      "relevant_pages": [6, 7],
+      "relevant_sections": ["Cell Structure", "Cell Types"],
+      "difficulty": "medium",
+      "topics": ["biology", "cells", "structure"],
+      "metadata": {}
+    },
+    {
+      "id": "phys_004",
+      "question": "What is energy and what are its forms?",
+      "question_type": "definition",
+      "expected_answer": "Energy is the capacity to do work. Its forms include kinetic energy (motion), potential energy (position), thermal energy (heat), chemical energy (bonds), electrical energy, and nuclear energy. Energy can convert between forms but cannot be created or destroyed.",
+      "relevant_pages": [60, 61],
+      "relevant_sections": ["Energy", "Conservation of Energy"],
+      "difficulty": "easy",
+      "topics": ["physics", "energy", "conservation"],
+      "metadata": {}
+    },
+    {
+      "id": "chem_005",
+      "question": "Describe the states of matter and their properties",
+      "question_type": "explanation",
+      "expected_answer": "The three main states of matter are solid (fixed shape and volume, particles tightly packed), liquid (fixed volume but variable shape, particles loosely packed), and gas (variable shape and volume, particles widely spread). Changes between states involve energy transfer.",
+      "relevant_pages": [20, 21],
+      "relevant_sections": ["States of Matter", "Phase Changes"],
+      "difficulty": "easy",
+      "topics": ["chemistry", "matter", "states"],
+      "metadata": {}
+    }
+  ]
+}
+

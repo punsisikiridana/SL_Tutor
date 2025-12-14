@@ -1,0 +1,54 @@
+# Enhanced SL Tutor Environment Configuration
+# ===========================================
+# Copy this file to .env and fill in your actual values
+
+# API Keys
+TOGETHER_API_KEY=your_together_api_key_here
+OPENAI_API_KEY=your_openai_api_key_here  # Optional
+ANTHROPIC_API_KEY=your_anthropic_api_key_here  # Optional
+
+# Data Paths
+SOURCE_DATA=./data/textbooks
+VECTOR_STORE=./data/vector_stores
+TEST_DATASETS=./data/test_datasets
+
+# Model Configuration
+EMBED_MODEL=BAAI/bge-large-en-v1.5
+LLM_MODEL=meta-llama/Llama-3.3-70B-Instruct-Turbo-Free
+LLM_TEMPERATURE=0.2
+LLM_MAX_TOKENS=512
+
+# Retrieval Configuration
+RETRIEVAL_STRATEGY=hybrid
+CHUNK_SIZE=500
+CHUNK_OVERLAP=50
+MAX_CHUNKS=10
+SIMILARITY_THRESHOLD=0.7
+
+# System Configuration
+ENABLE_QUALITY_VALIDATION=true
+ENABLE_PARALLEL_PROCESSING=true
+TIMEOUT_SECONDS=30
+MAX_RETRIES=2
+
+# Language Configuration
+DEFAULT_LANGUAGE=english
+ENABLE_TRANSLATION=false
+
+# Evaluation Configuration
+ENABLE_EVALUATION=true
+EVALUATION_METRICS=precision,recall,bleu,rouge
+
+# Logging Configuration
+LOG_LEVEL=INFO
+LOG_FILE=./logs/enhanced_sl_tutor.log
+
+# Performance Configuration
+CITATION_FORMAT=numbered
+ANSWER_STYLE=educational
+
+# Advanced Features
+ENABLE_RERANKING=true
+FUSION_METHOD=rrf
+SEMANTIC_WEIGHT=0.6
+LEXICAL_WEIGHT=0.4

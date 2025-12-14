@@ -1,0 +1,141 @@
+{
+  "dataset_name": "Grade 11 Science - Sinhala",
+  "language": "sinhala",
+  "subject": "science",
+  "grade_level": 11,
+  "created_date": "2024-10-18T00:00:00Z",
+  "description": "Evaluation dataset for Grade 11 Science textbook (Sinhala version)",
+  "questions": [
+    {
+      "id": "bio_001_si",
+      "question": "ප්‍රභාසංශ්ලේෂණය යනු කුමක්ද?",
+      "question_type": "definition",
+      "expected_answer": "ප්‍රභාසංශ්ලේෂණය යනු හරිත ශාක හිරු එළිය, ජලය සහ කාබන් ඩයොක්සයිඩ් භාවිතා කර ග්ලූකෝස් සහ ඔක්සිජන් නිපදවන ක්‍රියාවලියයි.",
+      "relevant_pages": [1, 2],
+      "relevant_sections": ["ශාක ජීව විද්‍යාව", "ශක්ති නිෂ්පාදනය"],
+      "difficulty": "easy",
+      "topics": ["ජීව විද්‍යාව", "ශාක", "ශක්තිය"],
+      "metadata": {
+        "english_equivalent": "bio_001"
+      }
+    },
+    {
+      "id": "bio_002_si",
+      "question": "සෛලීය ශ්වසනය පැහැදිලි කරන්න",
+      "question_type": "explanation",
+      "expected_answer": "සෛලීය ශ්වසනය යනු සෛල ග්ලූකෝස් සහ ඔක්සිජන් ශක්තිය (ATP), කාබන් ඩයොක්සයිඩ් සහ ජලය බවට පරිවර්තනය කරන පරිවෘත්තීය ක්‍රියාවලියකි.",
+      "relevant_pages": [3, 4, 5],
+      "relevant_sections": ["සෛල ජීව විද්‍යාව", "ශක්ති පරිවෘත්තීය"],
+      "difficulty": "medium",
+      "topics": ["ජීව විද්‍යාව", "සෛල", "පරිවෘත්තීය"],
+      "metadata": {
+        "english_equivalent": "bio_002"
+      }
+    },
+    {
+      "id": "chem_001_si",
+      "question": "රසායනික බන්ධන වර්ග මොනවාද?",
+      "question_type": "comparison",
+      "expected_answer": "ප්‍රධාන රසායනික බන්ධන වර්ග තුනක් ඇත: අයනික බන්ධන (ඉලෙක්ට්‍රෝන හුවමාරුව), සහසංයුජ බන්ධන (ඉලෙක්ට්‍රෝන බෙදාගැනීම), සහ ලෝහ බන්ධන (විසරණය වූ ඉලෙක්ට්‍රෝන).",
+      "relevant_pages": [10, 11],
+      "relevant_sections": ["රසායනික බන්ධනය"],
+      "difficulty": "medium",
+      "topics": ["රසායන විද්‍යාව", "බන්ධන", "පරමාණු"],
+      "metadata": {
+        "english_equivalent": "chem_001"
+      }
+    },
+    {
+      "id": "bio_003_si",
+      "question": "හදවත ක්‍රියා කරන්නේ කෙසේද?",
+      "question_type": "process",
+      "expected_answer": "හදවත කුහර හතරක් (ඇට්‍රියා දෙකක් සහ වෙන්ට්‍රිකල් දෙකක්) හරහා රුධිරය පොම්ප කරයි. ශරීරයෙන් ඔක්සිජන් රහිත රුධිරය ලබාගෙන, එය පෙනහලු වෙත ඔක්සිජන්කරණය සඳහා යවා, පසුව ඔක්සිජන් සහිත රුධිරය ශරීරය පුරා බෙදා හරියි.",
+      "relevant_pages": [15, 16, 17],
+      "relevant_sections": ["රුධිර සංසරණ පද්ධතිය", "මානව ව්‍යුහ විද්‍යාව"],
+      "difficulty": "medium",
+      "topics": ["ජීව විද්‍යාව", "ව්‍යුහ විද්‍යාව", "සංසරණය"],
+      "metadata": {
+        "english_equivalent": "bio_003"
+      }
+    },
+    {
+      "id": "phys_001_si",
+      "question": "නිව්ටන්ගේ චලිත නියම අර්ථ දක්වන්න",
+      "question_type": "definition",
+      "expected_answer": "නිව්ටන්ගේ නියම තුනක් ඇත: 1) විවේකයේ ඇති වස්තුවක් බලයක් යොදන තෙක් විවේකයේම පවතී; 2) බලය = ස්කන්ධය × ත්වරණය (F=ma); 3) සෑම ක්‍රියාවකටම සමාන හා ප්‍රතිවිරුද්ධ ප්‍රතික්‍රියාවක් ඇත.",
+      "relevant_pages": [25, 26],
+      "relevant_sections": ["යාන්ත්‍ර විද්‍යාව", "බල සහ චලිතය"],
+      "difficulty": "medium",
+      "topics": ["භෞතික විද්‍යාව", "චලිතය", "බල"],
+      "metadata": {
+        "english_equivalent": "phys_001"
+      }
+    },
+    {
+      "id": "chem_002_si",
+      "question": "pH පරිමාණය යනු කුමක්ද සහ එය මනින්නේ කුමක්ද?",
+      "question_type": "definition",
+      "expected_answer": "pH පරිමාණය විසඳුමක ආම්ලිකතාව හෝ ක්ෂාරතාව මනිනු ලබයි, 0 (වඩාත්ම ආම්ලික) සිට 14 (වඩාත්ම ක්ෂාරික) දක්වා, 7 උදාසීන වේ. එය විසඳුමේ හයිඩ්‍රජන් අයන සාන්ද්‍රණය නියෝජනය කරයි.",
+      "relevant_pages": [30, 31],
+      "relevant_sections": ["අම්ල සහ භෂ්ම", "රසායනික ගුණ"],
+      "difficulty": "easy",
+      "topics": ["රසායන විද්‍යාව", "අම්ල", "භෂ්ම"],
+      "metadata": {
+        "english_equivalent": "chem_002"
+      }
+    },
+    {
+      "id": "bio_004_si",
+      "question": "DNA හි ව්‍යුහය සහ කාර්යය විස්තර කරන්න",
+      "question_type": "explanation",
+      "expected_answer": "DNA (ඩීඔක්සිරයිබෝනියුක්ලික් අම්ලය) යනු නියුක්ලියෝටයිඩ වලින් සමන්විත ද්විත්ව හෙලික්ස් අණුවකි. එය ජාන තොරතුරු ගබඩා කර ප්‍රෝටීන සංශ්ලේෂණය සඳහා උපදෙස් සපයයි.",
+      "relevant_pages": [40, 41, 42],
+      "relevant_sections": ["ජාන විද්‍යාව", "අණුක ජීව විද්‍යාව"],
+      "difficulty": "hard",
+      "topics": ["ජීව විද්‍යාව", "ජාන විද්‍යාව", "DNA"],
+      "metadata": {
+        "english_equivalent": "bio_004"
+      }
+    },
+    {
+      "id": "phys_002_si",
+      "question": "වේගය සහ ප්‍රවේගය අතර වෙනස කුමක්ද?",
+      "question_type": "comparison",
+      "expected_answer": "වේගය යනු වස්තුවක් කෙතරම් වේගයෙන් චලනය වේද යන්න නිරූපණය කරන ස්කේලර් ප්‍රමාණයක් වන අතර, ප්‍රවේගය යනු වේගය සහ චලන දිශාව යන දෙකම ඇතුළත් වෙක්ටර් ප්‍රමාණයකි.",
+      "relevant_pages": [27, 28],
+      "relevant_sections": ["චලන විද්‍යාව", "චලිතය"],
+      "difficulty": "easy",
+      "topics": ["භෞතික විද්‍යාව", "චලිතය", "චලන විද්‍යාව"],
+      "metadata": {
+        "english_equivalent": "phys_002"
+      }
+    },
+    {
+      "id": "chem_003_si",
+      "question": "ආවර්තිතා වගුවේ සංවිධානය පැහැදිලි කරන්න",
+      "question_type": "explanation",
+      "expected_answer": "ආවර්තිතා වගුව මූලද්‍රව්‍ය පරමාණුක සංඛ්‍යාව අනුව සංවිධානය කර ඇත. එකම තීරුවේ (කාණ්ඩ) මූලද්‍රව්‍ය සමාන රසායනික ගුණ බෙදා ගනී.",
+      "relevant_pages": [35, 36],
+      "relevant_sections": ["ආවර්තිතා වගුව", "මූලද්‍රව්‍ය"],
+      "difficulty": "medium",
+      "topics": ["රසායන විද්‍යාව", "මූලද්‍රව්‍ය", "ආවර්තිතා වගුව"],
+      "metadata": {
+        "english_equivalent": "chem_003"
+      }
+    },
+    {
+      "id": "bio_005_si",
+      "question": "මයිටෝසිස් යනු කුමක්ද සහ එය වැදගත් වන්නේ ඇයි?",
+      "question_type": "explanation",
+      "expected_answer": "මයිටෝසිස් යනු සමාන දියණු සෛල දෙකක් නිපදවන සෛල බෙදීමයි. එය වර්ධනය, පටක අලුත්වැඩියාව සහ අලිංගික ප්‍රජනනය සඳහා වැදගත් වේ.",
+      "relevant_pages": [45, 46],
+      "relevant_sections": ["සෛල බෙදීම", "වර්ධනය සහ සංවර්ධනය"],
+      "difficulty": "medium",
+      "topics": ["ජීව විද්‍යාව", "සෛල", "බෙදීම"],
+      "metadata": {
+        "english_equivalent": "bio_005"
+      }
+    }
+  ]
+}
+
